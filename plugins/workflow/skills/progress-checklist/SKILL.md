@@ -31,6 +31,13 @@ Then shape the items:
 
 Keep each item to one line: the place, then what changes there. Detail such as IDs, conditions and handlers belongs in the reply's body when you work on that item, not in the checklist.
 
+**Never start an item's text with a list marker** (`1.`, `1)`, `-`, `*`, `+`). Markdown reads `- [ ] 1. Save` as a numbered list nested inside the item, so the terminal puts the text on its own line and can relabel it `a.`, `b.`. When the user needs to refer to items by number, use a letter prefix and a colon:
+
+```markdown
+- [ ] T1: Save with every field empty
+- [ ] T2: Cancel returns to the list
+```
+
 ## Step 2: Show it
 
 Put a header first, with a link to the ticket when there is one, then the list:
